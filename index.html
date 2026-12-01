@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="按《论语》前九单元的背诵范围练习期末选词填空。">
+  <meta name="theme-color" content="#133e38">
+  <title>《论语》选词填空</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="bank.js" defer></script>
+  <script src="quiz.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="frame header-content">
+      <div class="wordmark"><div class="seal" aria-hidden="true">論語</div><span>《论语》选词填空</span></div>
+      <span class="range">前九单元</span>
+    </div>
+  </header>
+  <main class="frame">
+    <section class="workbench" aria-label="练习模式">
+      <nav class="mode-picker" aria-label="练习模式">
+        <button type="button" data-mode="mock">期末模拟</button>
+        <button type="button" data-mode="unit">单元练习</button>
+        <button type="button" data-mode="wrong">错题重练 <span id="mistake-count" aria-hidden="true"></span></button>
+      </nav>
+      <label id="paper-control">选卷（12 套）
+        <select id="paper-picker"></select>
+      </label>
+      <label id="unit-control" hidden>选择单元
+        <select id="unit-picker"></select>
+      </label>
+    </section>
+    <section class="paper" id="paper" aria-labelledby="paper-title">
+      <header class="paper-header">
+        <div>
+          <h1 id="paper-title"></h1>
+          <p id="paper-instructions"></p>
+        </div>
+        <div class="paper-facts" id="paper-facts"></div>
+      </header>
+      <div id="result" class="result" hidden></div>
+      <div id="paper-body">
+        <section class="questions-section" id="questions-pane" aria-labelledby="questions-heading">
+          <div class="section-heading">
+            <h2 id="questions-heading">一、挖空原句</h2>
+            <button class="text-button" type="button" data-action="pool">跳到选项</button>
+          </div>
+          <ol class="question-list" id="questions"></ol>
+        </section>
+        <section class="pool-section" id="pool" tabindex="-1" aria-labelledby="pool-heading">
+          <div class="section-heading">
+            <div><h2 id="pool-heading">二、共用选项</h2><p id="pool-instructions"></p></div>
+            <span class="pool-count" id="pool-count"></span>
+          </div>
+          <div class="pool-current" id="pool-current" hidden>
+            <div class="pool-current-heading"><strong id="pool-active-label"></strong><button class="text-button" type="button" data-action="active-question">回到原句</button></div>
+            <p id="pool-active-stem" class="pool-active-stem"></p>
+          </div>
+          <div class="option-grid" id="options"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer class="action-bar" id="action-bar">
+    <div class="frame action-content">
+      <div class="action-status"><span id="progress"></span><strong id="active-caption"></strong></div>
+      <div class="action-buttons">
+        <button type="button" class="secondary" id="quick-jump"></button>
+        <button type="button" class="primary" id="submit"></button>
+      </div>
+    </div>
+  </footer>
+  <dialog id="confirm">
+    <form method="dialog">
+      <h2>确认操作</h2>
+      <p id="confirm-message"></p>
+      <div class="dialog-actions">
+        <button type="submit" class="secondary" value="cancel" autofocus>取消</button>
+        <button type="submit" class="primary" value="confirm">确认</button>
+      </div>
+    </form>
+  </dialog>
+  <div class="sr-only" id="announcement" role="status" aria-live="polite"></div>
+  <noscript><p class="frame">请启用浏览器的 JavaScript 以开始答题。</p></noscript>
+</body>
+</html>
