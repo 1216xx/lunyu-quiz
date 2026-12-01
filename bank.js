@@ -46,7 +46,8 @@ window.lunyuBank = {
           "after": "？”",
           "answer": "不亦君子乎"
         }
-      ]
+      ],
+      "title": "学而时习之"
     },
     {
       "chapter": "1.2",
@@ -89,7 +90,8 @@ window.lunyuBank = {
           "after": "，未之有也。君子务本，本立而道生。孝弟也者，其为仁之本与？”",
           "answer": "而好作乱者"
         }
-      ]
+      ],
+      "title": "君子务本"
     },
     {
       "chapter": "1.4",
@@ -114,7 +116,8 @@ window.lunyuBank = {
           "after": "？与朋友交而不信乎？传不习乎？”",
           "answer": "为人谋而不忠乎"
         }
-      ]
+      ],
+      "title": "吾日三省吾身"
     },
     {
       "chapter": "1.6",
@@ -151,7 +154,8 @@ window.lunyuBank = {
           "after": "，则以学文。”",
           "answer": "行有余力"
         }
-      ]
+      ],
+      "title": "弟子入则孝"
     },
     {
       "chapter": "1.10",
@@ -188,7 +192,8 @@ window.lunyuBank = {
           "after": "人之求之与？”",
           "answer": "其诸异乎"
         }
-      ]
+      ],
+      "title": "夫子温良恭俭让"
     },
     {
       "chapter": "1.14",
@@ -225,7 +230,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "可谓好学也已"
         }
-      ]
+      ],
+      "title": "君子食无求饱"
     },
     {
       "chapter": "1.15",
@@ -268,7 +274,8 @@ window.lunyuBank = {
           "after": "，告诸往而知来者。”",
           "answer": "始可与言《诗》已矣"
         }
-      ]
+      ],
+      "title": "如切如磋如琢如磨"
     },
     {
       "chapter": "2.3",
@@ -305,7 +312,8 @@ window.lunyuBank = {
           "after": "，有耻且格。”",
           "answer": "齐之以礼"
         }
-      ]
+      ],
+      "title": "道之以德齐之以礼"
     },
     {
       "chapter": "2.4",
@@ -348,7 +356,8 @@ window.lunyuBank = {
           "after": "，不逾矩。”",
           "answer": "七十而从心所欲"
         }
-      ]
+      ],
+      "title": "吾十有五而志于学"
     },
     {
       "chapter": "2.19",
@@ -379,7 +388,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "民不服"
         }
-      ]
+      ],
+      "title": "举直错诸枉"
     },
     {
       "chapter": "3.1",
@@ -404,7 +414,8 @@ window.lunyuBank = {
           "after": "，孰不可忍也！”",
           "answer": "是可忍也"
         }
-      ]
+      ],
+      "title": "八佾舞于庭"
     },
     {
       "chapter": "3.5",
@@ -423,7 +434,8 @@ window.lunyuBank = {
           "after": "也。”",
           "answer": "诸夏之亡"
         }
-      ]
+      ],
+      "title": "夷狄之有君"
     },
     {
       "chapter": "3.9",
@@ -466,7 +478,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "则吾能征之矣"
         }
-      ]
+      ],
+      "title": "夏礼吾能言之"
     },
     {
       "chapter": "3.19",
@@ -485,7 +498,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "臣事君以忠"
         }
-      ]
+      ],
+      "title": "君使臣以礼臣事君以忠"
     },
     {
       "chapter": "3.21",
@@ -534,7 +548,8 @@ window.lunyuBank = {
           "after": "。’”子闻之，曰：“成事不说，遂事不谏，既往不咎。”",
           "answer": "使民战栗"
         }
-      ]
+      ],
+      "title": "成事不说遂事不谏"
     },
     {
       "chapter": "3.25",
@@ -553,7 +568,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "未尽善也"
         }
-      ]
+      ],
+      "title": "尽美矣又尽善也"
     },
     {
       "chapter": "4.2",
@@ -590,7 +606,8 @@ window.lunyuBank = {
           "after": "，不可以久处约，不可以长处乐。仁者安仁，知者利仁。”",
           "answer": "不仁者"
         }
-      ]
+      ],
+      "title": "仁者安仁知者利仁"
     },
     {
       "chapter": "4.5",
@@ -639,7 +656,8 @@ window.lunyuBank = {
           "after": "，恶乎成名？君子无终食之间违仁，造次必于是，颠沛必于是。”",
           "answer": "君子去仁"
         }
-      ]
+      ],
+      "title": "君子无终食之间违仁"
     },
     {
       "chapter": "4.8",
@@ -658,7 +676,8 @@ window.lunyuBank = {
           "after": "，夕死可矣。”",
           "answer": "朝闻道"
         }
-      ]
+      ],
+      "title": "朝闻道夕死可矣"
     },
     {
       "chapter": "4.11",
@@ -689,7 +708,8 @@ window.lunyuBank = {
           "after": "，小人怀土；君子怀刑，小人怀惠。”",
           "answer": "君子怀德"
         }
-      ]
+      ],
+      "title": "君子怀德"
     },
     {
       "chapter": "4.15",
@@ -714,7 +734,8 @@ window.lunyuBank = {
           "after": "，忠恕而已矣。”",
           "answer": "夫子之道"
         }
-      ]
+      ],
+      "title": "吾道一以贯之"
     },
     {
       "chapter": "4.16",
@@ -733,7 +754,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "小人喻于利"
         }
-      ]
+      ],
+      "title": "君子喻于义"
     },
     {
       "chapter": "4.17",
@@ -752,7 +774,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "见不贤而内自省也"
         }
-      ]
+      ],
+      "title": "见贤思齐焉"
     },
     {
       "chapter": "4.24",
@@ -771,7 +794,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "敏于行"
         }
-      ]
+      ],
+      "title": "讷于言而敏于行"
     },
     {
       "chapter": "4.25",
@@ -790,7 +814,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "必有邻"
         }
-      ]
+      ],
+      "title": "德不孤必有邻"
     },
     {
       "chapter": "5.7",
@@ -827,7 +852,8 @@ window.lunyuBank = {
           "after": "。子曰：“由也好勇过我，无所取材。”",
           "answer": "子路闻之喜"
         }
-      ]
+      ],
+      "title": "道不行乘桴浮于海"
     },
     {
       "chapter": "5.9",
@@ -852,7 +878,8 @@ window.lunyuBank = {
           "after": "？回也闻一以知十，赐也闻一以知二。”子曰：“弗如也。吾与女，弗如也。”",
           "answer": "赐也何敢望回"
         }
-      ]
+      ],
+      "title": "回也闻一以知十"
     },
     {
       "chapter": "5.10",
@@ -895,7 +922,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "于予与改是"
         }
-      ]
+      ],
+      "title": "听其言而观其行"
     },
     {
       "chapter": "5.13",
@@ -926,7 +954,8 @@ window.lunyuBank = {
           "after": "；夫子之言性与天道，不可得而闻也。”",
           "answer": "夫子之文章，可得而闻也"
         }
-      ]
+      ],
+      "title": "夫子之文章"
     },
     {
       "chapter": "5.21",
@@ -957,7 +986,8 @@ window.lunyuBank = {
           "after": "，其愚不可及也。”",
           "answer": "其知可及也"
         }
-      ]
+      ],
+      "title": "其知可及其愚不可及"
     },
     {
       "chapter": "6.3",
@@ -994,7 +1024,8 @@ window.lunyuBank = {
           "after": "。今也则亡，未闻好学者也。”",
           "answer": "不幸短命死矣"
         }
-      ]
+      ],
+      "title": "不迁怒不贰过"
     },
     {
       "chapter": "6.11",
@@ -1025,7 +1056,8 @@ window.lunyuBank = {
           "after": "，人不堪其忧，回也不改其乐。贤哉，回也！”",
           "answer": "在陋巷"
         }
-      ]
+      ],
+      "title": "贤哉回也"
     },
     {
       "chapter": "6.17",
@@ -1044,7 +1076,8 @@ window.lunyuBank = {
           "after": "？”",
           "answer": "何莫由斯道也"
         }
-      ]
+      ],
+      "title": "何莫由斯道也"
     },
     {
       "chapter": "6.18",
@@ -1069,7 +1102,8 @@ window.lunyuBank = {
           "after": "，然后君子。”",
           "answer": "文质彬彬"
         }
-      ]
+      ],
+      "title": "文质彬彬然后君子"
     },
     {
       "chapter": "6.20",
@@ -1088,7 +1122,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "好之者不如乐之者"
         }
-      ]
+      ],
+      "title": "知之者不如好之者"
     },
     {
       "chapter": "6.23",
@@ -1131,7 +1166,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "知者乐，仁者寿"
         }
-      ]
+      ],
+      "title": "知者乐水仁者乐山"
     },
     {
       "chapter": "6.27",
@@ -1156,7 +1192,8 @@ window.lunyuBank = {
           "after": "！”",
           "answer": "亦可以弗畔矣夫"
         }
-      ]
+      ],
+      "title": "博学于文约之以礼"
     },
     {
       "chapter": "6.28",
@@ -1187,7 +1224,8 @@ window.lunyuBank = {
           "after": "，子路不说。夫子矢之曰：“予所否者，天厌之！天厌之！”",
           "answer": "子见南子"
         }
-      ]
+      ],
+      "title": "子见南子"
     },
     {
       "chapter": "7.1",
@@ -1212,7 +1250,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "窃比于我老彭"
         }
-      ]
+      ],
+      "title": "述而不作信而好古"
     },
     {
       "chapter": "7.2",
@@ -1237,7 +1276,8 @@ window.lunyuBank = {
           "after": "，何有于我哉？”",
           "answer": "诲人不倦"
         }
-      ]
+      ],
+      "title": "学而不厌诲人不倦"
     },
     {
       "chapter": "7.3",
@@ -1274,7 +1314,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "是吾忧也"
         }
-      ]
+      ],
+      "title": "是吾忧也"
     },
     {
       "chapter": "7.5",
@@ -1299,7 +1340,8 @@ window.lunyuBank = {
           "after": "！”",
           "answer": "梦见周公"
         }
-      ]
+      ],
+      "title": "吾不复梦见周公"
     },
     {
       "chapter": "7.7",
@@ -1318,7 +1360,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "吾未尝无诲焉"
         }
-      ]
+      ],
+      "title": "自行束脩以上"
     },
     {
       "chapter": "7.8",
@@ -1349,7 +1392,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "则不复也"
         }
-      ]
+      ],
+      "title": "不愤不启不悱不发"
     },
     {
       "chapter": "7.14",
@@ -1374,7 +1418,8 @@ window.lunyuBank = {
           "after": "，三月不知肉味，曰：“不图为乐之至于斯也！”",
           "answer": "子在齐闻《韶》"
         }
-      ]
+      ],
+      "title": "子在齐闻韶"
     },
     {
       "chapter": "7.16",
@@ -1411,7 +1456,8 @@ window.lunyuBank = {
           "after": "。不义而富且贵，于我如浮云。”",
           "answer": "乐亦在其中矣"
         }
-      ]
+      ],
+      "title": "不义而富且贵于我如浮云"
     },
     {
       "chapter": "7.18",
@@ -1430,7 +1476,8 @@ window.lunyuBank = {
           "after": "。",
           "answer": "皆雅言也"
         }
-      ]
+      ],
+      "title": "子所雅言"
     },
     {
       "chapter": "7.19",
@@ -1455,7 +1502,8 @@ window.lunyuBank = {
           "after": "。’”",
           "answer": "不知老之将至云尔"
         }
-      ]
+      ],
+      "title": "发愤忘食乐以忘忧"
     },
     {
       "chapter": "7.20",
@@ -1474,7 +1522,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "敏以求之者也"
         }
-      ]
+      ],
+      "title": "我非生而知之者"
     },
     {
       "chapter": "7.22",
@@ -1505,7 +1554,8 @@ window.lunyuBank = {
           "after": "，必有我师焉。择其善者而从之，其不善者而改之。”",
           "answer": "三人行"
         }
-      ]
+      ],
+      "title": "三人行必有我师焉"
     },
     {
       "chapter": "7.37",
@@ -1524,7 +1574,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "小人长戚戚"
         }
-      ]
+      ],
+      "title": "君子坦荡荡"
     },
     {
       "chapter": "8.1",
@@ -1549,7 +1600,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "民无得而称焉"
         }
-      ]
+      ],
+      "title": "泰伯其可谓至德也已矣"
     },
     {
       "chapter": "8.3",
@@ -1586,7 +1638,8 @@ window.lunyuBank = {
           "after": "，吾知免夫！小子！”",
           "answer": "而今而后"
         }
-      ]
+      ],
+      "title": "战战兢兢如履薄冰"
     },
     {
       "chapter": "8.6",
@@ -1617,7 +1670,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "君子人也"
         }
-      ]
+      ],
+      "title": "临大节而不可夺"
     },
     {
       "chapter": "8.7",
@@ -1654,7 +1708,8 @@ window.lunyuBank = {
           "after": "？死而后已，不亦远乎？”",
           "answer": "不亦重乎"
         }
-      ]
+      ],
+      "title": "士不可以不弘毅"
     },
     {
       "chapter": "8.9",
@@ -1673,7 +1728,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "不可使知之"
         }
-      ]
+      ],
+      "title": "民可使由之"
     },
     {
       "chapter": "8.13",
@@ -1722,7 +1778,8 @@ window.lunyuBank = {
           "after": "，耻也。”",
           "answer": "富且贵焉"
         }
-      ]
+      ],
+      "title": "笃信好学守死善道"
     },
     {
       "chapter": "8.19",
@@ -1759,7 +1816,8 @@ window.lunyuBank = {
           "after": "；焕乎！其有文章。”",
           "answer": "其有成功也"
         }
-      ]
+      ],
+      "title": "大哉尧之为君也"
     },
     {
       "chapter": "9.4",
@@ -1778,7 +1836,8 @@ window.lunyuBank = {
           "after": "。",
           "answer": "毋固、毋我"
         }
-      ]
+      ],
+      "title": "毋意毋必毋固毋我"
     },
     {
       "chapter": "9.5",
@@ -1821,7 +1880,8 @@ window.lunyuBank = {
           "after": "，后死者不得与于斯文也；天之未丧斯文也，匡人其如予何？”",
           "answer": "天之将丧斯文也"
         }
-      ]
+      ],
+      "title": "匡人其如予何"
     },
     {
       "chapter": "9.6",
@@ -1858,7 +1918,8 @@ window.lunyuBank = {
           "after": "！吾少也贱，故多能鄙事。君子多乎哉？不多也。”",
           "answer": "太宰知我乎"
         }
-      ]
+      ],
+      "title": "吾少也贱故多能鄙事"
     },
     {
       "chapter": "9.9",
@@ -1883,7 +1944,8 @@ window.lunyuBank = {
           "after": "！”",
           "answer": "吾已矣夫"
         }
-      ]
+      ],
+      "title": "凤鸟不至河不出图"
     },
     {
       "chapter": "9.11",
@@ -1938,7 +2000,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "末由也已"
         }
-      ]
+      ],
+      "title": "循循然善诱人"
     },
     {
       "chapter": "9.12",
@@ -1981,7 +2044,8 @@ window.lunyuBank = {
           "after": "，予死于道路乎？”",
           "answer": "予纵不得大葬"
         }
-      ]
+      ],
+      "title": "吾谁欺欺天乎"
     },
     {
       "chapter": "9.13",
@@ -2012,7 +2076,8 @@ window.lunyuBank = {
           "after": "，韫椟而藏诸？求善贾而沽诸？”子曰：“沽之哉！沽之哉！我待贾者也。”",
           "answer": "有美玉于斯"
         }
-      ]
+      ],
+      "title": "我待贾者也"
     },
     {
       "chapter": "9.14",
@@ -2037,7 +2102,8 @@ window.lunyuBank = {
           "after": "。或曰：“陋，如之何？”子曰：“君子居之，何陋之有？”",
           "answer": "子欲居九夷"
         }
-      ]
+      ],
+      "title": "君子居之何陋之有"
     },
     {
       "chapter": "9.17",
@@ -2056,7 +2122,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "不舍昼夜"
         }
-      ]
+      ],
+      "title": "逝者如斯夫"
     },
     {
       "chapter": "9.22",
@@ -2075,7 +2142,8 @@ window.lunyuBank = {
           "after": "者有矣夫！”",
           "answer": "秀而不实"
         }
-      ]
+      ],
+      "title": "苗而不秀秀而不实"
     },
     {
       "chapter": "9.23",
@@ -2106,7 +2174,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "斯亦不足畏也已"
         }
-      ]
+      ],
+      "title": "后生可畏"
     },
     {
       "chapter": "9.25",
@@ -2131,7 +2200,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "过则勿惮改"
         }
-      ]
+      ],
+      "title": "主忠信过则勿惮改"
     },
     {
       "chapter": "9.26",
@@ -2150,7 +2220,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "匹夫不可夺志也"
         }
-      ]
+      ],
+      "title": "匹夫不可夺志也"
     },
     {
       "chapter": "9.28",
@@ -2175,7 +2246,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "然后知松柏之后凋也"
         }
-      ]
+      ],
+      "title": "岁寒然后知松柏之后凋也"
     },
     {
       "chapter": "9.29",
@@ -2200,7 +2272,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "勇者不惧"
         }
-      ]
+      ],
+      "title": "知者不惑仁者不忧"
     },
     {
       "chapter": "9.30",
@@ -2237,7 +2310,8 @@ window.lunyuBank = {
           "after": "。”",
           "answer": "可与立，未可与权"
         }
-      ]
+      ],
+      "title": "可与共学未可与适道"
     }
   ],
   "papers": [

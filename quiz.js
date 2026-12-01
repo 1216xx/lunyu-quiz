@@ -14,9 +14,13 @@ const quickJump = byId("quick-jump");
 const dialog = byId("confirm");
 const paperPicker = byId("paper-picker");
 const unitPicker = byId("unit-picker");
+const reviewPicker = byId("review-picker");
+const review = byId("review");
+const reviewList = byId("review-list");
+const coverReview = byId("cover-review");
 const storageKey = "lunyu-matching-v1";
 const splitView = window.matchMedia("(orientation: landscape) and (min-width: 500px) and (max-height: 600px)");
-const defaultState = { mode: "mock", paper: 1, unit: 1, attempts: {}, seen: {}, wrong: {} };
+const defaultState = { mode: "review", reviewUnit: 0, memorized: {}, paper: 1, unit: 1, attempts: {}, seen: {}, wrong: {} };
 
 function loadProgress() {
   try {
@@ -31,6 +35,7 @@ function loadProgress() {
 
 const progress = loadProgress();
 let pendingAction;
+let reviewCovered = false;
 
 function saveProgress() {
   try { localStorage.setItem(storageKey, JSON.stringify(progress)); } catch {
@@ -137,8 +142,77 @@ function button(classes, text, action, value) {
 units.forEach((name, index) => {
   const option = element("option", null, "第" + "一二三四五六七八九"[index] + "单元　" + name);
   option.value = index + 1;
+  reviewPicker.append(option.cloneNode(true));
   unitPicker.append(option);
 });
+
+function reviewChapters() {
+  return progress.reviewUnit ? chapters.filter(item => item.unit === progress.reviewUnit) : chapters;
+}
+
+function updateReviewCount(list = reviewChapters()) {
+  const learned = list.filter(item => progress.memorized[item.chapter]).length;
+  byId("review-count").textContent = "已背 " + learned + " / " + list.length + " 条";
+}
+
+function reviewChapter(item) {
+  const row = element("li", "review-entry");
+  const heading = element("div", "review-entry-head");
+  const title = element("h3", "review-entry-title");
+  title.append(element("span", "review-chapter", item.chapter), document.createTextNode(item.title));
+  const label = element("label", "review-check", "已背");
+  const check = element("input");
+  check.type = "checkbox";
+  check.checked = Boolean(progress.memorized[item.chapter]);
+  check.setAttribute("aria-label", "标记已背 " + item.chapter + " " + item.title);
+  check.addEventListener("change", () => {
+    if (check.checked) progress.memorized[item.chapter] = true;
+    else delete progress.memorized[item.chapter];
+    saveProgress();
+    updateReviewCount();
+  });
+  label.prepend(check);
+  heading.append(title, label);
+
+  const original = element("p", "review-original", item.original);
+  original.hidden = reviewCovered;
+  row.append(heading);
+  if (reviewCovered) {
+    const reveal = button("text-button", "显示原文", "reveal", item.chapter);
+    reveal.setAttribute("aria-expanded", "false");
+    reveal.setAttribute("aria-label", "显示 " + item.chapter + " 原文");
+    reveal.addEventListener("click", () => {
+      original.hidden = !original.hidden;
+      reveal.textContent = original.hidden ? "显示原文" : "遮住原文";
+      reveal.setAttribute("aria-expanded", String(!original.hidden));
+      reveal.setAttribute("aria-label", reveal.textContent + " " + item.chapter);
+    });
+    row.append(reveal);
+  }
+  row.append(original);
+  return row;
+}
+
+function renderReview() {
+  const list = reviewChapters();
+  reviewPicker.value = progress.reviewUnit;
+  coverReview.textContent = reviewCovered ? "显示全部原文" : "遮住原文";
+  coverReview.setAttribute("aria-pressed", String(reviewCovered));
+  byId("review-practice").textContent = progress.reviewUnit ? "练本单元" : "开始模拟";
+  updateReviewCount(list);
+  const unitNumbers = [...new Set(list.map(item => item.unit))];
+  reviewList.replaceChildren(...unitNumbers.map(unit => {
+    const group = element("section", "review-group");
+    const groupHeader = element("header", "review-group-head");
+    const practice = button("text-button", "练本单元", "practice-unit", unit);
+    practice.setAttribute("aria-label", "练习" + units[unit - 1]);
+    groupHeader.append(element("h2", null, "第" + "一二三四五六七八九"[unit - 1] + "单元 · " + units[unit - 1]), practice);
+    const rows = element("ol", "review-entries");
+    rows.append(...list.filter(item => item.unit === unit).map(reviewChapter));
+    group.append(groupHeader, rows);
+    return group;
+  }));
+}
 
 function correctCount(round) {
   return round.questionIds.filter(id => round.answers[id] === id).length;
@@ -150,18 +224,27 @@ function updateQuickJump(round) {
 }
 
 function render() {
+  const reviewing = progress.mode === "review";
+  document.querySelectorAll("[data-mode]").forEach(control => {
+    control.setAttribute("aria-pressed", control.dataset.mode === progress.mode);
+  });
+  byId("mistake-count").textContent = wrongEntries().length || "";
+  byId("paper-control").hidden = progress.mode !== "mock";
+  byId("unit-control").hidden = progress.mode !== "unit";
+  byId("review-control").hidden = !reviewing;
+  paper.hidden = reviewing;
+  review.hidden = !reviewing;
+  if (reviewing) {
+    byId("action-bar").hidden = true;
+    renderReview();
+    return;
+  }
   const round = attempt();
   const total = round.questionIds.length;
-  const count = wrongEntries().length;
   const completed = Object.keys(round.answers).length;
   const activeIndex = round.questionIds.indexOf(round.active);
   const unitLabel = units[progress.unit - 1];
 
-  document.querySelectorAll("[data-mode]").forEach(control => {
-    control.setAttribute("aria-pressed", control.dataset.mode === progress.mode);
-  });
-  byId("mistake-count").textContent = count || "";
-  byId("paper-control").hidden = progress.mode !== "mock";
   for (const option of paperPicker.options) {
     const index = Number(option.value);
     const saved = progress.attempts[index ? "paper-" + index : "mock"];
@@ -171,7 +254,6 @@ function render() {
     option.textContent = option.dataset.label + status;
   }
   paperPicker.value = progress.paper;
-  byId("unit-control").hidden = progress.mode !== "unit";
   unitPicker.value = progress.unit;
   byId("paper-body").hidden = !total;
   byId("action-bar").hidden = !total;
@@ -393,13 +475,14 @@ function nextRound() {
 function switchMode(mode, { fresh = false, changeBlank = false } = {}) {
   progress.mode = mode;
   const current = attempt();
-  if (
+  if (mode !== "review" && (
     fresh || !current || (mode === "wrong" && !current.questionIds.length && wrongEntries().length)
-  ) makeRound({ changeBlank });
+  )) makeRound({ changeBlank });
   saveProgress();
   render();
   questionsPane.scrollTop = 0;
   pool.scrollTop = 0;
+  review.scrollTop = 0;
   window.scrollTo(0, 0);
 }
 
@@ -414,6 +497,26 @@ paperPicker.addEventListener("change", () => {
 unitPicker.addEventListener("change", () => {
   progress.unit = Number(unitPicker.value);
   switchMode("unit");
+});
+reviewPicker.addEventListener("change", () => {
+  progress.reviewUnit = Number(reviewPicker.value);
+  switchMode("review");
+});
+coverReview.addEventListener("click", () => {
+  reviewCovered = !reviewCovered;
+  renderReview();
+});
+function practiceReviewUnit(unit) {
+  progress.unit = unit;
+  switchMode("unit");
+}
+byId("review-practice").addEventListener("click", () => {
+  if (progress.reviewUnit) practiceReviewUnit(progress.reviewUnit);
+  else switchMode("mock");
+});
+reviewList.addEventListener("click", event => {
+  const target = event.target.closest("[data-action='practice-unit']");
+  if (target) practiceReviewUnit(Number(target.dataset.value));
 });
 
 paper.addEventListener("click", event => {
@@ -443,6 +546,7 @@ quickJump.addEventListener("click", () => {
 });
 
 splitView.addEventListener("change", () => {
+  if (progress.mode === "review") return;
   updateQuickJump(attempt());
   if (splitView.matches && !attempt().finished) revealCurrentBlank();
 });
@@ -458,5 +562,5 @@ byId("submit").addEventListener("click", () => {
   else grade();
 });
 
-if (!attempt()) makeRound();
+if (progress.mode !== "review" && !attempt()) makeRound();
 render();

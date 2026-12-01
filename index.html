@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="按《论语》前九单元的背诵范围练习期末选词填空。">
+  <meta name="description" content="复习《论语》前九单元的 74 条背诵原文，再做选词填空。">
   <meta name="theme-color" content="#133e38">
   <title>《论语》选词填空</title>
   <link rel="stylesheet" href="style.css">
@@ -20,6 +20,7 @@
   <main class="frame">
     <section class="workbench" aria-label="练习模式">
       <nav class="mode-picker" aria-label="练习模式">
+        <button type="button" data-mode="review">背诵清单</button>
         <button type="button" data-mode="mock">期末模拟</button>
         <button type="button" data-mode="unit">单元练习</button>
         <button type="button" data-mode="wrong">错题重练 <span id="mistake-count" aria-hidden="true"></span></button>
@@ -30,6 +31,22 @@
       <label id="unit-control" hidden>选择单元
         <select id="unit-picker"></select>
       </label>
+      <label id="review-control" hidden>复习范围
+        <select id="review-picker"><option value="0">全部九个单元</option></select>
+      </label>
+    </section>
+    <section class="paper review" id="review" aria-labelledby="review-title" hidden>
+      <header class="review-top">
+        <div>
+          <h1 id="review-title">背诵清单</h1>
+          <p class="review-count" id="review-count" aria-live="polite"></p>
+        </div>
+        <div class="review-actions">
+          <button type="button" class="secondary" id="cover-review" aria-pressed="false">遮住原文</button>
+          <button type="button" class="primary" id="review-practice">开始模拟</button>
+        </div>
+      </header>
+      <div id="review-list"></div>
     </section>
     <section class="paper" id="paper" aria-labelledby="paper-title">
       <header class="paper-header">
